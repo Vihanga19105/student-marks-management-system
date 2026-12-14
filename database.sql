@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS StudentDB;
+
+USE StudentDB;
+
+CREATE TABLE IF NOT EXISTS Student (
+    id VARCHAR(20) PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    prfMarks INT NOT NULL,
+    dbmsMarks INT NOT NULL
+);

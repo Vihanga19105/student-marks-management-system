@@ -1,0 +1,25 @@
+# NetBeans private files
+/nbproject/private/
+
+# Build files
+/build/
+/dist/
+/target/
+*.class
+*.log
+
+# Database credentials
+.env
+.env.*
+db.properties
+
+# Local student data
+/Student.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
